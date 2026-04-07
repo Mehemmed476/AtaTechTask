@@ -1,0 +1,37 @@
+@model ICollection<Business.DTOs.EmployeeDTOs.EmployeeGetDTO>
+
+<table class="table table-bordered table-hover align-middle">
+    <thead class="table-dark">
+    <tr>
+        <th>#</th>
+        <th>Full Name</th>
+        <th style="width: 260px;">Actions</th>
+    </tr>
+    </thead>
+    <tbody>
+    @{
+    int count = 1;
+    }
+    @foreach (var item in Model)
+    {
+    <tr>
+        <td>@count</td>
+        <td>@item.FullName</td>
+        <td>
+            <button class="btn btn-sm btn-info text-white btn-details" data-id="@item.Id">
+                Details
+            </button>
+
+            <button class="btn btn-sm btn-warning btn-edit" data-id="@item.Id">
+                Edit
+            </button>
+
+            <button class="btn btn-sm btn-danger btn-trash" data-id="@item.Id">
+                Trash
+            </button>
+        </td>
+    </tr>
+    count++;
+    }
+    </tbody>
+</table>

@@ -1,0 +1,17 @@
+C:\Users\Maga\RiderProjects\AtaTechTask\Data.MsSQL\bin\Debug\net8.0\Data.MsSQL.deps.json
+C:\Users\Maga\RiderProjects\AtaTechTask\Data.MsSQL\bin\Debug\net8.0\Data.MsSQL.runtimeconfig.json
+C:\Users\Maga\RiderProjects\AtaTechTask\Data.MsSQL\bin\Debug\net8.0\Data.MsSQL.dll
+C:\Users\Maga\RiderProjects\AtaTechTask\Data.MsSQL\bin\Debug\net8.0\Data.MsSQL.pdb
+C:\Users\Maga\RiderProjects\AtaTechTask\Data.MsSQL\bin\Debug\net8.0\Domain.dll
+C:\Users\Maga\RiderProjects\AtaTechTask\Data.MsSQL\bin\Debug\net8.0\Domain.pdb
+C:\Users\Maga\RiderProjects\AtaTechTask\Data.MsSQL\obj\Debug\net8.0\Data.MsSQL.csproj.AssemblyReference.cache
+C:\Users\Maga\RiderProjects\AtaTechTask\Data.MsSQL\obj\Debug\net8.0\Data.MsSQL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Maga\RiderProjects\AtaTechTask\Data.MsSQL\obj\Debug\net8.0\Data.MsSQL.AssemblyInfoInputs.cache
+C:\Users\Maga\RiderProjects\AtaTechTask\Data.MsSQL\obj\Debug\net8.0\Data.MsSQL.AssemblyInfo.cs
+C:\Users\Maga\RiderProjects\AtaTechTask\Data.MsSQL\obj\Debug\net8.0\Data.MsSQL.csproj.CoreCompileInputs.cache
+C:\Users\Maga\RiderProjects\AtaTechTask\Data.MsSQL\obj\Debug\net8.0\Data.MsSQL.csproj.Up2Date
+C:\Users\Maga\RiderProjects\AtaTechTask\Data.MsSQL\obj\Debug\net8.0\Data.MsSQL.dll
+C:\Users\Maga\RiderProjects\AtaTechTask\Data.MsSQL\obj\Debug\net8.0\refint\Data.MsSQL.dll
+C:\Users\Maga\RiderProjects\AtaTechTask\Data.MsSQL\obj\Debug\net8.0\Data.MsSQL.pdb
+C:\Users\Maga\RiderProjects\AtaTechTask\Data.MsSQL\obj\Debug\net8.0\Data.MsSQL.genruntimeconfig.cache
+C:\Users\Maga\RiderProjects\AtaTechTask\Data.MsSQL\obj\Debug\net8.0\ref\Data.MsSQL.dll

@@ -1,0 +1,33 @@
+@model ICollection<Business.DTOs.PositionDTOs.PositionGetDTO>
+
+<table class="table table-bordered table-hover align-middle">
+    <thead class="table-secondary">
+    <tr>
+        <th>#</th>
+        <th>Position Name</th>
+        <th style="width: 260px;">Actions</th>
+    </tr>
+    </thead>
+    <tbody>
+    @{
+        int count = 1;
+    }
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@count</td>
+            <td>@item.PositionName</td>
+            <td>
+                <button class="btn btn-sm btn-success btn-restore" data-id="@item.Id">
+                    Restore
+                </button>
+
+                <button class="btn btn-sm btn-dark btn-hard-delete" data-id="@item.Id">
+                    Delete Permanently
+                </button>
+            </td>
+        </tr>
+        count++;
+    }
+    </tbody>
+</table>

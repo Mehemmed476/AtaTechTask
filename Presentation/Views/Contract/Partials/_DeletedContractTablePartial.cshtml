@@ -1,0 +1,39 @@
+@model ICollection<Business.DTOs.ContractDTOs.ContractGetDTO>
+
+<table class="table table-bordered table-hover align-middle">
+    <thead class="table-secondary">
+    <tr>
+        <th>#</th>
+        <th>Contract Date</th>
+        <th>Salary</th>
+        <th>Employee</th>
+        <th>Position</th>
+        <th style="width: 260px;">Actions</th>
+    </tr>
+    </thead>
+    <tbody>
+    @{
+        int count = 1;
+    }
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@count</td>
+            <td>@item.ContDate.ToString("dd.MM.yyyy")</td>
+            <td>@item.Salary</td>
+            <td>@item.EmployeeFullName</td>
+            <td>@item.PositionName</td>
+            <td>
+                <button class="btn btn-sm btn-success btn-restore" data-id="@item.Id">
+                    Restore
+                </button>
+
+                <button class="btn btn-sm btn-dark btn-hard-delete" data-id="@item.Id">
+                    Delete Permanently
+                </button>
+            </td>
+        </tr>
+        count++;
+    }
+    </tbody>
+</table>

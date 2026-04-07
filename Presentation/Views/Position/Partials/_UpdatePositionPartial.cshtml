@@ -1,0 +1,23 @@
+@model Business.DTOs.PositionDTOs.PositionPutDTO
+
+<div class="modal-header">
+    <h5 class="modal-title">Update Position</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body">
+    <form id="updatePositionForm">
+        <input asp-for="Id" type="hidden" />
+
+        <div class="mb-3">
+            <label class="form-label">Position Name</label>
+            <input asp-for="PositionName" class="form-control" />
+            <span asp-validation-for="PositionName" class="text-danger"></span>
+        </div>
+    </form>
+</div>
+
+<div class="modal-footer">
+    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+    <button type="button" class="btn btn-warning" id="btnUpdatePosition">Update</button>
+</div>

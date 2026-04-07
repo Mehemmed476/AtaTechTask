@@ -1,0 +1,53 @@
+@{
+    ViewData["Title"] = "Contracts";
+}
+
+<div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold">Contracts</h2>
+
+        <div class="d-flex gap-2">
+            <button class="btn btn-outline-secondary" id="btnToggleDeleted">
+                Show Deleted
+            </button>
+
+            <button type="button" class="btn btn-dark" id="btnOpenCreateModal">
+                + Add Contract
+            </button>
+        </div>
+    </div>
+
+    <div class="card shadow-sm mb-4">
+        <div class="card-header bg-dark text-white">
+            Active Contracts
+        </div>
+
+        <div class="card-body" id="activeContractsContainer">
+            <div class="text-center">
+                <span class="text-muted">Loading...</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="card shadow-sm d-none" id="deletedContractsCard">
+        <div class="card-header bg-secondary text-white">
+            Deleted Contracts
+        </div>
+
+        <div class="card-body" id="deletedContractsContainer">
+            <div class="text-center">
+                <span class="text-muted">Loading...</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="contractModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content" id="contractModalContent"></div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/pages/contract.js" asp-append-version="true"></script>
+}
